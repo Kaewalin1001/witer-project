@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# System
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Database schema & cascade delete
+src/db/
+
+# State management (business logic)
+src/store/
+
+# Context
+src/context/
+
+# Workspace tool components
+src/components/workspace/
+
+# Hooks
+src/hooks/
